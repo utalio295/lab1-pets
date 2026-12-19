@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<pets>
+    <pet>
+        <name>кеша</name>
+        <animal_type>попугай</animal_type>
+        <age>4</age>
+    </pet>
+</pets>
